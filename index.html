@@ -219,6 +219,15 @@
     .pessoa-larga .txt { align-self: center; max-width: 760px; }
   }
 
+  /* MOSTRA */
+  #mostra { background: #fff; }
+  .regras { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 34px; }
+  .regras > div { background: var(--creme); border-radius: var(--raio); padding: 22px 24px; }
+  .regras h3 { font-size: 1.05rem; margin-bottom: 6px; color: var(--musgo-700); }
+  .regras p { color: var(--texto-suave); font-size: .95rem; }
+  .mostra-botoes { margin-top: 30px; }
+  .btn-contorno { border: 1px solid var(--musgo-600); color: var(--musgo-700); }
+
   /* PARCEIROS */
   #parceiros { background: #fff; }
   .parceiros-grupo { margin-top: 40px; }
@@ -284,6 +293,7 @@
       <li><a href="#programacao">Programação</a></li>
       <li><a href="#palestrantes">Palestrantes</a></li>
       <li><a href="#inscricao">Inscrição</a></li>
+      <li><a href="#mostra">Mostra</a></li>
       <li><a href="#local">Local</a></li>
       <li><a href="#parceiros">Parceiros</a></li>
       <li><a href="#faq">Dúvidas</a></li>
@@ -385,7 +395,7 @@
       <div class="turno">
         <h3>Tarde <span>15h às 18h</span></h3>
         <div class="item"><span class="hora">15:00</span><div><span class="tag">Mesa-redonda</span><strong>Projetos Integradores</strong><small>Como funcionam os PIs do curso e o que os alunos produziram</small></div></div>
-        <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Produtos dos PIs e das disciplinas, coletivos EMBS e CORE e projetos dos laboratórios · Hall do CTEC</small></div></div>
+        <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Trabalhos de Projeto Integrador, disciplinas, coletivos, laboratórios e projetos independentes, com pôster ou protótipo · Hall do CTEC</small></div></div>
         <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Impressão 3D</strong><small>Severino Netto · Engenharia Biomédica/UFRN · Laboratório de Informática do Setor IV · 25 vagas</small></div></div>
       </div>
       <div class="turno">
@@ -400,7 +410,7 @@
       <div class="turno">
         <h3>Tarde <span>15h às 18h</span></h3>
         <div class="item"><span class="hora">15:00</span><div><span class="tag">Palestra</span><strong>Dados em saúde</strong><small>Gleyson Caldeira · Engenharia Elétrica e de Computação/UFRN</small></div></div>
-        <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Produtos dos PIs e das disciplinas, coletivos EMBS e CORE e projetos dos laboratórios · Hall do CTEC</small></div></div>
+        <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Trabalhos de Projeto Integrador, disciplinas, coletivos, laboratórios e projetos independentes, com pôster ou protótipo · Hall do CTEC</small></div></div>
         <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Bioinformática</strong><small>Epitácio Dantas de Farias Filho · Bioinformática/UFRN · Laboratório de Informática do Setor IV · 40 vagas</small></div></div>
       </div>
       <div class="turno">
@@ -456,6 +466,26 @@
         <li>Procure por "Simpósio de Engenharia Biomédica"</li>
         <li>Confirme sua inscrição e guarde o comprovante</li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<section id="mostra">
+  <div class="container">
+    <p class="rotulo">Mostra de projetos</p>
+    <h2 class="titulo">Apresente seu trabalho</h2>
+    <p class="intro">A mostra acontece nos dias 9 e 10 de dezembro, às 16h30, no Hall do CTEC. Inscreva seu trabalho e escolha como quer apresentar: com pôster, com protótipo ou com os dois.</p>
+    <div class="regras revelar">
+      <div><h3>Quem pode participar</h3><p>Trabalhos de Projeto Integrador ou não, ligados ou não a uma disciplina.</p></div>
+      <div><h3>Pôster ou protótipo</h3><p>O pôster não é obrigatório, mas quem não tiver pôster precisa levar um protótipo.</p></div>
+      <div><h3>Pôster</h3><p>Use o template do evento, em pé, com 90&nbsp;×&nbsp;120&nbsp;cm, e anexe o PDF (até 100 MB) no formulário.</p></div>
+      <div><h3>Apresentação</h3><p>Cada trabalho é apresentado em um único dia. Informe na inscrição o dia de preferência.</p></div>
+      <div><h3>Inscrição do trabalho</h3><p>Basta um envio por trabalho, com todos os autores. É preciso entrar com uma conta Google.</p></div>
+      <div><h3>Estrutura</h3><p>Se levar protótipo, diga no formulário se precisa de mesa ou de tomada.</p></div>
+    </div>
+    <div class="botoes mostra-botoes">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3DbVlG1Hg02UBcRkwJqs7lRI9A8qIHS9-eD-MgNUYKLObtQ/viewform" class="btn btn-primario" target="_blank" rel="noopener">Inscrever trabalho</a>
+      <a href="template-poster-mostra.pptx" class="btn btn-contorno" download>Baixar template do pôster (PPTX)</a>
     </div>
   </div>
 </section>
