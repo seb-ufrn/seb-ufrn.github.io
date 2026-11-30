@@ -7,6 +7,13 @@
 <meta name="description" content="I Simpósio de Engenharia Biomédica da UFRN, 9 e 10 de dezembro. Palestras, mesas-redondas, oficinas e mostra de projetos.">
 <link rel="icon" type="image/svg+xml" href="logo/icone.svg">
 <link rel="apple-touch-icon" href="logo/icone.png">
+<link rel="canonical" href="https://seb-ufrn.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://seb-ufrn.github.io/">
+<meta property="og:title" content="I Simpósio de Engenharia Biomédica · UFRN">
+<meta property="og:description" content="9 e 10 de dezembro de 2026, no CTEC/UFRN. Palestras, mesas-redondas, oficinas e mostra de projetos. Inscrição gratuita.">
+<meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://seb-ufrn.github.io/logo/instagram.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -263,7 +270,7 @@
       <svg viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M55 4l40 23v46l-40 23-40-23V27z" stroke="#a3b18a" stroke-width="8"/><path d="M4 58h28l8-20 12 42 10-30 6 8h28" stroke="#c8d96f" stroke-width="8"/></svg>
       SEB · UFRN
     </a>
-    <button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('nav ul').classList.toggle('aberto')">☰</button>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
     <ul>
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#programacao">Programação</a></li>
@@ -308,7 +315,7 @@
       </div>
     </div>
 
-    <div class="contagem" id="contagem" aria-live="polite">
+    <div class="contagem" id="contagem" role="timer">
       <div class="bloco"><span class="num" id="dias">--</span><span class="lbl">dias</span></div>
       <div class="bloco"><span class="num" id="horas">--</span><span class="lbl">horas</span></div>
       <div class="bloco"><span class="num" id="minutos">--</span><span class="lbl">min</span></div>
@@ -362,16 +369,16 @@
     <p class="intro">Programação preliminar, sujeita a alterações. Os nomes e temas serão confirmados em breve.</p>
 
     <div class="abas" role="tablist">
-      <button class="aba ativa" role="tab" data-dia="d1">9 de dezembro · Quarta</button>
-      <button class="aba" role="tab" data-dia="d2">10 de dezembro · Quinta</button>
+      <button class="aba ativa" role="tab" id="aba-d1" aria-selected="true" aria-controls="d1" data-dia="d1">9 de dezembro · Quarta</button>
+      <button class="aba" role="tab" id="aba-d2" aria-selected="false" aria-controls="d2" data-dia="d2">10 de dezembro · Quinta</button>
     </div>
 
-    <div class="dia ativo" id="d1">
+    <div class="dia ativo" id="d1" role="tabpanel" aria-labelledby="aba-d1">
       <div class="turno">
         <h3>Tarde <span>15h às 18h</span></h3>
         <div class="item"><span class="hora">15:00</span><div><span class="tag">Mesa-redonda</span><strong>Projetos Integradores (PI I, II, III e IV)</strong><small>Como funcionam os PIs do curso e o que os alunos produziram</small></div></div>
         <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Produtos dos PIs e das disciplinas, coletivos EMBS e CORE e projetos dos laboratórios · Hall do CTEC</small></div></div>
-        <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Impressão 3D</strong><small>Severino Netto · UFRN · Laboratório de Informática do Setor IV · vagas limitadas</small></div></div>
+        <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Impressão 3D</strong><small>Severino Netto · UFRN · Laboratório de Informática do Setor IV · 25 vagas</small></div></div>
       </div>
       <div class="turno">
         <h3>Noite <span>18h40 às 21h30</span></h3>
@@ -381,12 +388,12 @@
       </div>
     </div>
 
-    <div class="dia" id="d2">
+    <div class="dia" id="d2" role="tabpanel" aria-labelledby="aba-d2">
       <div class="turno">
         <h3>Tarde <span>15h às 18h</span></h3>
-        <div class="item"><span class="hora">15:00</span><div><span class="tag">Palestra</span><strong>Palestra a definir</strong><small>Palestrante a confirmar</small></div></div>
+        <div class="item"><span class="hora">15:00</span><div><span class="tag">Palestra</span><strong>Dados em saúde</strong><small>Gleyson Caldeira · Engenharia Elétrica e de Computação/UFRN</small></div></div>
         <div class="item"><span class="hora">16:30</span><div><span class="tag">Mostra</span><strong>Mostra de produtos e projetos</strong><small>Produtos dos PIs e das disciplinas, coletivos EMBS e CORE e projetos dos laboratórios · Hall do CTEC</small></div></div>
-        <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Bioinformática</strong><small>Ministrante a definir · Laboratório de Informática do Setor IV · vagas limitadas</small></div></div>
+        <div class="item"><span class="hora">17:00</span><div><span class="tag">Oficina</span><strong>Oficina de Bioinformática</strong><small>Ministrante a definir · Laboratório de Informática do Setor IV · 40 vagas</small></div></div>
       </div>
       <div class="turno">
         <h3>Noite <span>a partir das 18h40</span></h3>
@@ -407,6 +414,7 @@
       <div class="pessoa revelar"><div class="foto"><img src="gabriel.jpg" alt="Gabriel Nóbrega Vieira" loading="lazy"></div><div class="txt"><h3>Gabriel Nóbrega Vieira</h3><p class="cargo">Instituto Santos Dumont (ISD)</p><p class="tema">Oficina Ortopédica do ISD e a relação com a Engenharia Biomédica</p><p class="bio">Atua na Oficina Ortopédica do Instituto Santos Dumont, em Macaíba/RN, que produz órteses e próteses para os pacientes do Centro Especializado em Reabilitação (CER IV). Na palestra, apresenta como a oficina está sendo estruturada e as possibilidades de colaboração com o curso de Engenharia Biomédica da UFRN.</p></div></div>
       <div class="pessoa revelar"><div class="foto"><img src="renan-web.jpg" alt="Renan Matsuda" loading="lazy"></div><div class="txt"><h3>Renan Matsuda</h3><p class="cargo">IIN-ELS · Instituto Santos Dumont</p><p class="tema">Neuromodulação: engenharia para estimular o cérebro</p><p class="bio">Físico médico, com mestrado e doutorado em Física Aplicada à Medicina e Biologia pela USP. É professor e pesquisador do Instituto Internacional de Neurociências Edmond e Lily Safra (IIN-ELS), que faz parte do Instituto Santos Dumont. Trabalha com neurotecnologia, em especial estimulação magnética transcraniana, neuronavegação, robótica e interfaces cérebro-máquina, e ajudou a desenvolver o software livre InVesalius Navigator. Hoje pesquisa neuromodulação, conectividade cerebral e estimulação em tempo real.</p></div></div>
       <div class="pessoa revelar"><div class="foto"><img src="nicolas.png" alt="Nicolas Rodrigues Veras" loading="lazy"></div><div class="txt"><h3>Nicolas Rodrigues Veras</h3><p class="cargo">Departamento de Engenharia Biomédica · UFRN</p><p class="tema">Regulação em saúde e tecnologia: dados a serviço do SUS</p><p class="bio">Engenheiro biomédico formado pela UFRN, mestre em Ciência, Tecnologia e Inovação e doutor em Engenharia Elétrica e de Computação, também pela UFRN. É professor substituto do Departamento de Engenharia Biomédica da UFRN e pesquisador do Laboratório de Inovação Tecnológica em Saúde (LAIS/UFRN), onde trabalha com dados e tecnologia aplicados à gestão do SUS, em temas como a regulação de leitos no Rio Grande do Norte e a eficiência da rede pública de tomógrafos.</p></div></div>
+      <div class="pessoa revelar"><div class="foto"><span class="iniciais">GC</span></div><div class="txt"><h3>Gleyson Caldeira</h3><p class="cargo">Doutorando em Engenharia Elétrica e de Computação · UFRN</p><p class="tema">Dados em saúde</p><p class="bio">Doutorando e mestre em Engenharia Elétrica e de Computação pela UFRN. Na dissertação de mestrado, usou sistemas de informação e inteligência artificial para modelar a capacidade produtiva e o financiamento da rede assistencial do SUS. O trabalho faz parte do projeto FiscalizaSUS, do LAIS/UFRN, do NAVI/IFRN e do Ministério da Saúde.</p></div></div>
     </div>
 
     <div class="subsecao">
@@ -418,7 +426,7 @@
       <div class="pessoa revelar"><div class="foto"><img src="alice.jpeg" alt="Alice Suassuna" loading="lazy"></div><div class="txt"><h3>Alice Suassuna</h3><p class="cargo">SESAP/RN · IFRN</p><p class="bio">Engenheira clínica da Secretaria de Estado da Saúde Pública do Rio Grande do Norte (SESAP/RN) e professora substituta do IFRN no curso de Equipamentos Biomédicos.</p></div></div>
       <div class="pessoa revelar"><div class="foto"><img src="rafael.jpeg" alt="Rafael Contreras" loading="lazy"></div><div class="txt"><h3>Rafael Contreras</h3><p class="cargo">HUOL/UFRN · Ebserh</p><p class="bio">Engenheiro clínico do Hospital Universitário Onofre Lopes (HUOL/UFRN).</p></div></div>
       <div class="pessoa revelar"><div class="foto"><img src="pedro.jpg" alt="Pedro Saler" loading="lazy"></div><div class="txt"><h3>Pedro Saler</h3><p class="cargo">SIHA</p><p class="bio">Engenheiro clínico e fundador da SIHA, empresa que presta serviços de engenharia clínica.</p></div></div>
-      <div class="pessoa revelar"><div class="foto"><span class="iniciais">HF</span></div><div class="txt"><h3>Heitor Farias</h3><p class="cargo">Unimed Natal</p><p class="bio">Engenheiro clínico da Unimed Natal.</p></div></div>
+      <div class="pessoa revelar"><div class="foto"><img src="heitor-web.jpg" alt="Heitor Farias" loading="lazy"></div><div class="txt"><h3>Heitor Farias</h3><p class="cargo">Unimed Natal</p><p class="bio">Engenheiro clínico da Unimed Natal.</p></div></div>
     </div>
   </div>
 </section>
@@ -430,7 +438,7 @@
         <p class="rotulo">Inscrição</p>
         <h2 class="titulo">Inscreva-se pelo SIGAA</h2>
         <p>As inscrições são gratuitas e feitas pelo SIGAA da UFRN. Quem se inscreve e tem a presença registrada recebe certificado de participação.</p>
-        <p class="aviso">As instruções detalhadas e o período de inscrição serão divulgados em breve.</p>
+        <p class="aviso">As inscrições ainda não estão abertas. O período e as instruções, inclusive para as oficinas, serão divulgados em breve.</p>
       </div>
       <ol class="passos">
         <li>Acesse o SIGAA com seu login da UFRN</li>
@@ -475,16 +483,6 @@
         <div class="logo-slot logo-real"><img src="ufrn.png" alt="Universidade Federal do Rio Grande do Norte"></div>
       </div>
     </div>
-    <div class="parceiros-grupo">
-      <h3 class="subtitulo">Apoio e patrocínio</h3>
-      <!-- Para cada parceiro: troque um logo-slot por <div class="logo-slot"><img src="logo-parceiro.png" alt="Nome do parceiro"></div> -->
-      <div class="logos">
-        <div class="logo-slot">Sua marca aqui</div>
-        <div class="logo-slot">Sua marca aqui</div>
-        <div class="logo-slot">Sua marca aqui</div>
-        <div class="logo-slot">Sua marca aqui</div>
-      </div>
-    </div>
     <div class="seja-parceiro revelar">
       <div><h3>Quer apoiar o simpósio?</h3><p>Empresas, laboratórios e instituições podem apoiar com patrocínio, coffee break, brindes ou estrutura para a mostra de projetos. Sua marca aparece no site e na divulgação do evento.</p></div>
       <a href="mailto:luciana.mendes@ufrn.br?subject=Apoio%20ao%20I%20Simp%C3%B3sio%20de%20Engenharia%20Biom%C3%A9dica" class="btn btn-primario">Fale com a organização</a>
@@ -500,7 +498,7 @@
       <details><summary>Preciso ser aluno de Engenharia Biomédica?</summary><p>Não. O evento é voltado principalmente para estudantes de Engenharia Biomédica, mas estudantes de outros cursos de tecnologia também podem participar.</p></details>
       <details><summary>A inscrição é paga?</summary><p>Não, a participação é gratuita. A inscrição é feita pelo SIGAA.</p></details>
       <details><summary>Vai ter certificado?</summary><p>Sim. O certificado é emitido para quem tiver a presença registrada durante o evento.</p></details>
-      <details><summary>As oficinas têm vagas limitadas?</summary><p>Sim. As oficinas acontecem em laboratório de informática e as vagas dependem da capacidade da sala. Como se inscrever nelas será divulgado junto com a programação final.</p></details>
+      <details><summary>As oficinas têm vagas limitadas?</summary><p>Sim. São 25 vagas na Oficina de Impressão 3D (9/12) e 40 na Oficina de Bioinformática (10/12). As inscrições nas oficinas ainda não estão abertas. Como se inscrever será divulgado em breve.</p></details>
     </div>
   </div>
 </section>
@@ -518,12 +516,14 @@
 <script>
   // Contagem regressiva até 9/12/2026, 15h, horário de Natal (UTC-3)
   const alvo = new Date('2026-12-09T15:00:00-03:00').getTime();
+  const fim = new Date('2026-12-10T22:00:00-03:00').getTime();
   const el = id => document.getElementById(id);
   const dois = n => String(n).padStart(2, '0');
   function tick() {
     const d = alvo - Date.now();
     if (d <= 0) {
-      el('contagem').innerHTML = '<div class="bloco" style="padding:16px 26px"><span class="num" style="font-size:1.5rem">Está acontecendo!</span></div>';
+      const msg = Date.now() < fim ? 'Está acontecendo!' : 'Evento encerrado';
+      el('contagem').innerHTML = '<div class="bloco" style="padding:16px 26px"><span class="num" style="font-size:1.5rem">' + msg + '</span></div>';
       return clearInterval(t);
     }
     el('dias').textContent = Math.floor(d / 864e5);
@@ -535,14 +535,26 @@
 
   // Abas da programação
   document.querySelectorAll('.aba').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.aba').forEach(x => x.classList.remove('ativa'));
+    document.querySelectorAll('.aba').forEach(x => { x.classList.remove('ativa'); x.setAttribute('aria-selected', 'false'); });
     document.querySelectorAll('.dia').forEach(x => x.classList.remove('ativo'));
     b.classList.add('ativa');
+    b.setAttribute('aria-selected', 'true');
     el(b.dataset.dia).classList.add('ativo');
   }));
 
+  // No segundo dia, já abre a programação do dia 10
+  if (Date.now() >= new Date('2026-12-10T00:00:00-03:00').getTime()) el('aba-d2').click();
+
+  // Menu mobile
+  const menuBtn = document.querySelector('.menu-btn');
+  const menu = aberto => {
+    document.querySelector('nav ul').classList.toggle('aberto', aberto);
+    menuBtn.setAttribute('aria-expanded', aberto);
+    menuBtn.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+  };
+  menuBtn.addEventListener('click', () => menu(menuBtn.getAttribute('aria-expanded') !== 'true'));
   // Fecha o menu mobile ao clicar num link
-  document.querySelectorAll('nav ul a').forEach(a => a.addEventListener('click', () => document.querySelector('nav ul').classList.remove('aberto')));
+  document.querySelectorAll('nav ul a').forEach(a => a.addEventListener('click', () => menu(false)));
 
   // Animação ao rolar
   const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); } }), { threshold: .12 });
