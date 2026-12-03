@@ -196,6 +196,7 @@
   .passos { list-style: none; counter-reset: p; }
   .passos li { counter-increment: p; display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid rgba(163,177,138,.18); }
   .passos li:last-child { border: 0; }
+  .passos a { color: var(--lima); text-decoration: underline; text-underline-offset: 3px; }
   .passos li::before {
     content: counter(p); flex: 0 0 30px; height: 30px; border-radius: 50%;
     background: var(--lima); color: var(--musgo-900); font-weight: 700;
@@ -457,15 +458,17 @@
     <div class="inscricao-box revelar">
       <div>
         <p class="rotulo">Inscrição</p>
-        <h2 class="titulo">Inscreva-se pelo SIGAA</h2>
-        <p>As inscrições são gratuitas e feitas pelo SIGAA da UFRN. Quem se inscreve e tem a presença registrada recebe certificado de participação.</p>
-        <p class="aviso">As inscrições ainda não estão abertas. O período e as instruções, inclusive para as oficinas, serão divulgados em breve.</p>
+        <h2 class="titulo">Inscreva-se pelo SIGEVENTOS</h2>
+        <p>As inscrições são gratuitas e feitas pelo SIGEVENTOS da UFRN. Quem se inscreve e tem a presença registrada recebe certificado de participação.</p>
+        <p class="aviso"><strong>As inscrições para o Simpósio e para as Oficinas estão abertas.</strong></p>
+        <a href="https://sigeventos.ufrn.br/" target="_blank" rel="noopener" class="btn btn-primario" style="margin-top:22px">Abrir o SIGEVENTOS</a>
       </div>
       <ol class="passos">
-        <li>Acesse o SIGAA com seu login da UFRN</li>
-        <li>Vá em <strong>Extensão → Inscrição On-line</strong></li>
-        <li>Procure por "Simpósio de Engenharia Biomédica"</li>
-        <li>Confirme sua inscrição e guarde o comprovante</li>
+        <li><span>Acesse <a href="https://sigeventos.ufrn.br/" target="_blank" rel="noopener"><strong>sigeventos.ufrn.br</strong></a>. Se você é da UFRN, entre com o login do SIGAA. Se não é, cadastre-se e faça o login.</span></li>
+        <li><span>Vá em <strong>Módulos → Área do Participante</strong></span></li>
+        <li><span>Clique em <strong>“Inscrições e Submissões de Trabalhos”</strong> do “I Simpósio de Engenharia Biomédica”</span></li>
+        <li><span>Clique em <strong>Realizar uma nova inscrição</strong></span></li>
+        <li><span>Para as oficinas, clique em “I Simpósio de Engenharia Biomédica da UFRN” e se inscreva na oficina desejada</span></li>
       </ol>
     </div>
   </div>
@@ -553,9 +556,9 @@
     <h2 class="titulo">Perguntas frequentes</h2>
     <div class="faq">
       <details><summary>Preciso ser aluno de Engenharia Biomédica?</summary><p>Não. O evento é voltado principalmente para estudantes de Engenharia Biomédica, mas estudantes de outros cursos de tecnologia também podem participar.</p></details>
-      <details><summary>A inscrição é paga?</summary><p>Não, a participação é gratuita. A inscrição é feita pelo SIGAA.</p></details>
+      <details><summary>A inscrição é paga?</summary><p>Não, a participação é gratuita. A inscrição é feita pelo SIGEVENTOS da UFRN (sigeventos.ufrn.br).</p></details>
       <details><summary>Vai ter certificado?</summary><p>Sim. O certificado é emitido para quem tiver a presença registrada durante o evento.</p></details>
-      <details><summary>As oficinas têm vagas limitadas?</summary><p>Sim. São 25 vagas na Oficina de Impressão 3D (9/12) e 40 na Oficina de Bioinformática (10/12). As inscrições nas oficinas ainda não estão abertas. Como se inscrever será divulgado em breve.</p></details>
+      <details><summary>As oficinas têm vagas limitadas?</summary><p>Sim. São 25 vagas na Oficina de Impressão 3D (9/12) e 40 na Oficina de Bioinformática (10/12). As inscrições nas oficinas estão abertas e são feitas pelo SIGEVENTOS, depois da inscrição no simpósio (veja o passo a passo em Inscrição).</p></details>
     </div>
   </div>
 </section>
