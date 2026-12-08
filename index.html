@@ -229,6 +229,36 @@
   .mostra-botoes { margin-top: 30px; }
   .btn-contorno { border: 1px solid var(--musgo-600); color: var(--musgo-700); }
 
+  /* TRABALHOS POR DIA */
+  #trabalhos { background: var(--creme); }
+  #trabalhos .abas { margin: 22px 0 28px; flex-wrap: wrap; }
+  #trabalhos .aba { border-color: var(--salvia); color: var(--musgo-700); }
+  #trabalhos .aba em { font-style: normal; font-size: .78rem; margin-left: 6px; padding: 1px 8px; border-radius: 99px; background: var(--salvia-claro); color: var(--musgo-800); }
+  #trabalhos .aba.ativa { background: var(--musgo-800); color: var(--creme); border-color: var(--musgo-800); }
+  #trabalhos .aba.ativa em { background: var(--lima); color: var(--musgo-900); }
+  .busca-trab { margin-top: 26px; max-width: 520px; }
+  .busca-trab input { width: 100%; font: inherit; padding: 13px 18px; border-radius: 99px; border: 1px solid var(--salvia); background: #fff; color: var(--texto); }
+  .busca-trab input:focus { outline: 2px solid var(--musgo-500); outline-offset: 1px; }
+  .busca-trab p { margin-top: 12px; color: var(--texto-suave); }
+  .mostra-dia { display: none; }
+  .mostra-dia.ativo { display: block; }
+  .mostra-dia-titulo { display: none; font-size: 1.3rem; color: var(--musgo-800); margin: 34px 0 4px; }
+  .buscando .abas { display: none; }
+  .buscando .mostra-dia { display: block; }
+  .buscando .mostra-dia-titulo { display: block; }
+  .buscando .mostra-dia.vazio, .setor.vazio, .trab.oculto { display: none; }
+  .setor { margin-top: 26px; }
+  .setor h4 { font-size: 1rem; color: var(--musgo-800); margin-bottom: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .setor h4 span { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; padding: 3px 10px; border-radius: 99px; background: var(--musgo-700); color: var(--lima); }
+  .trabs { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+  .trab { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid var(--salvia-claro); border-radius: var(--raio); padding: 16px 18px; }
+  .trab .mesa { flex: 0 0 52px; text-align: center; font-size: .64rem; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-suave); }
+  .trab .mesa b { display: block; font-family: 'Space Grotesk'; font-size: 1.6rem; line-height: 1.1; color: var(--musgo-700); letter-spacing: 0; }
+  .trab strong { display: block; color: var(--musgo-800); line-height: 1.35; }
+  .trab small { display: block; margin-top: 6px; color: var(--texto-suave); font-size: .84rem; }
+  .tag-pi { display: inline-block; margin-top: 8px; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; padding: 2px 8px; border-radius: 99px; background: rgba(200,217,111,.35); color: var(--musgo-700); }
+  @media (max-width: 420px) { .trabs { grid-template-columns: 1fr; } }
+
   /* PARCEIROS */
   #parceiros { background: #fff; }
   .parceiros-grupo { margin-top: 40px; }
@@ -296,6 +326,7 @@
       <li><a href="#palestrantes">Palestrantes</a></li>
       <li><a href="#inscricao">Inscrição</a></li>
       <li><a href="#mostra">Mostra</a></li>
+      <li><a href="#trabalhos">Trabalhos</a></li>
       <li><a href="#local">Local</a></li>
       <li><a href="#parceiros">Parceiros</a></li>
       <li><a href="#faq">Dúvidas</a></li>
@@ -494,6 +525,75 @@
   </div>
 </section>
 
+<section id="trabalhos">
+  <div class="container">
+    <p class="rotulo">Mostra de projetos</p>
+    <h2 class="titulo">Trabalhos por dia</h2>
+    <p class="intro">36 trabalhos, apresentados a partir das 16h30 no Hall do CTEC. Procure seu nome para ver o dia, o setor e a mesa do seu trabalho.</p>
+    <div class="busca-trab"><input type="search" id="busca-trab" placeholder="Buscar por nome ou título" aria-label="Buscar trabalho por nome ou título"><p id="busca-vazio" hidden>Nenhum trabalho encontrado.</p></div>
+    <div class="abas" role="tablist">
+      <button class="aba ativa" role="tab" id="aba-m1" aria-selected="true" aria-controls="m1" data-dia="m1">9 de dezembro · Quarta <em>18</em></button>
+      <button class="aba" role="tab" id="aba-m2" aria-selected="false" aria-controls="m2" data-dia="m2">10 de dezembro · Quinta <em>18</em></button>
+    </div>
+    <div class="mostra-dia ativo" id="m1" role="tabpanel" aria-labelledby="aba-m1">
+      <h3 class="mostra-dia-titulo">9 de dezembro · Quarta</h3>
+      <div class="setor"><h4><span>Setor A</span> Equipamentos hospitalares e imagem médica</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>1</b></span><div><strong>MedTrack: sistema de gestão e rastreabilidade de equipamentos médico-hospitalares</strong><small>Maria Fernanda de França Antunes</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>2</b></span><div><strong>Verificação da higiene hospitalar por fluorescência UV e processamento de imagens</strong><small>Gabriella Lemos da Silva, Lívian Cerqueira M. C. de Sousa, Mizael Cristino de O. Queiroz, Raiury Lira Borges</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>3</b></span><div><strong>Desenvolvimento de um manual técnico para padronização da aquisição de imagens de lesões bucais com uso de smartphones</strong><small>Vinicius Ribeiro Rocha, Heliana Bezerra Soares, Caroline Dantas Vilar</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>4</b></span><div><strong>Avaliação preliminar de um sistema CAD baseado em atributos ABCD para classificação de lesões cutâneas</strong><small>Raiury Lira Borges, Lívian Cerqueira M. C. de Sousa, Caroline Dantas Vilar, Heliana Bezerra Soares</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>5</b></span><div><strong>Clear Wounds: segmentação e mensuração de feridas cutâneas</strong><small>Lucas Pastore Polese, Mateus Mendes Soares de Oliveira</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>6</b></span><div><strong>Identificação de padrões de atrofia cerebral em imagens de ressonância magnética via processamento digital de imagens</strong><small>Mizael Cristino de Oliveira Queiroz, Mikael Marcos Rodrigues Costa da Silva</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>7</b></span><div><strong>MedCheck: sistema inteligente de checklist automatizado para verificação de equipamentos de proteção individual</strong><small>Yasmin Maria Santana de Melo, José Lucas da Silveira Oliveira, Mizael Cristino de Oliveira Queiroz, Lívian Cerqueira Mousinho Cordeiro de Sousa, Gabriella Lemos da Silva, Raiury Lira Borges</small><span class="tag-pi">Projeto Integrador</span></div></article>
+      </div></div>
+      <div class="setor"><h4><span>Setor B</span> Ensino, acessibilidade e inclusão</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>8</b></span><div><strong>Descomplicando a Engenharia Biomédica: estações lúdicas de aprendizagem para estudantes do 6º ano</strong><small>Gabriella Lemos da Silva, Yasmin Maria Santana de Melo, Analice de Lima Fellinne, Pablo Henrico Farias da Costa</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>9</b></span><div><strong>Interface músculo-máquina gamificada para o ensino de eletrofisiologia</strong><small>Gabriella Lemos da Silva, Raiury Lira Borges, Ana Augusta Rangel</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>10</b></span><div><strong>Acessibilidade em saúde: aplicação web para suporte à leitura de laudos médicos em Libras</strong><small>Gabriella Lemos da Silva</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>11</b></span><div><strong>Sistema de sinalização luminosa para inclusão de pessoas com deficiência auditiva em ambiente escolar</strong><small>Analice de Lima Fellinne, Gabriella Lemos da Silva, Bruno Renovato de Souza Dias, Thyana Maria S. S. Andrade</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>12</b></span><div><strong>Protótipo de cadeira de baixo custo para criança com paralisia cerebral</strong><small>Yasmin Maria Santana de Melo, Cleilton Kevilin de Macedo Rodrigues</small><span class="tag-pi">Projeto Integrador</span></div></article>
+      </div></div>
+      <div class="setor"><h4><span>Setor C</span> Monitoramento, assistiva e instrumentação</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>13</b></span><div><strong>Desenvolvimento de um sistema embarcado para monitoramento do posicionamento para alarme de risco de queda de leito</strong><small>Gabrielly Blasques Oliveira Albuquerque, Yuri José Roberto Oliveira, Rafael Medeiros e Albuquerque, Thyana Maria S. S. Andrade, Matheus de Araújo Guedes</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>14</b></span><div><strong>Sistema de alarme de emergência sem fio para banheiros em instituição de longa permanência para idosos</strong><small>Alexsandro Lima da Silva, Antoniony Fernandes de Araújo, Francisca Thais Queiroz Rego, Gabrielly Blasques Oliveira Albuquerque, João Henrique de Melo Cesar de Albuquerque</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>15</b></span><div><strong>Prótese mioelétrica acessível: base modular de baixo custo (etapa 1)</strong><small>Lucas Fernandes Silva de Souza</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>16</b></span><div><strong>Monitor Multiparamétrico ESPecial: sinais vitais em tempo real com ESP32</strong><small>Bárbara Trindade Espois, Alicia de Moraes Souza, Harian Judson Feitosa Silva, Nicolas Guedes Nunes, Rudigle Tertuliano Dantas Rego, Vivian dos Santos Pereira</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>17</b></span><div><strong>GuttIO: sistema IoT para monitoramento de terapia infusional</strong><small>Bárbara Trindade Espois, Layza Wanessa de Souza Araujo, Lissa Maria Nascimento de Andrade</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>18</b></span><div><strong>Sistema mecânico de baixo custo para automação do charriot de microscópio óptico</strong><small>Luísa Tannus Lima, Eduardo Felipe Borges Fernandes, Lissa Maria Nascimento de Andrade, Bárbara Trindade Espois, Geisa Miquelino de Souza</small><span class="tag-pi">Projeto Integrador</span></div></article>
+      </div></div>
+    </div>
+    <div class="mostra-dia" id="m2" role="tabpanel" aria-labelledby="aba-m2">
+      <h3 class="mostra-dia-titulo">10 de dezembro · Quinta</h3>
+      <div class="setor"><h4><span>Setor A</span> Cuidado, hospital e imagem clínica</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>1</b></span><div><strong>NotificaUBS: monitoramento ativo e comunicação inteligente para o cuidado da pessoa idosa na Atenção Primária</strong><small>Érica Alves da Silva Lucena, Harian Judson Feitosa Silva, José Lucas da Silveira Oliveira, Liana Lysia Cavalcanti Vieira de Brito, Lucas Paiva dos Santos, Luis Felipe Nascimento Soares, Maionara Amaro Firmino, Myleyde Dayane Pereira da Silva, Aquiles Medeiros Filgueira Burlamaqui, Edna Maria Dantas Oliveira, José Adailton Silva Filizzola, Luciana da Silva Ferreira Bittencourt, Maria Helena Pires Araújo Barbosa, Pâmela Claudiane Marcelino Alves da Silva</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>2</b></span><div><strong>Dispositivo de monitoramento de rotina: segurança no domicílio</strong><small>Érica Alves da Silva Lucena, Harian Judson Feitosa Silva, José Lucas da Silveira Oliveira, Liana Lysia Cavalcanti Vieira de Brito, Lucas Paiva dos Santos, Luis Felipe Nascimento Soares, Maionara Amaro Firmino, Myleyde Dayane Pereira da Silva, Aquiles Medeiros Filgueira Burlamaqui, Edna Maria Dantas Oliveira, José Adailton Silva Filizzola, Luciana da Silva Ferreira Bittencourt, Maria Helena Pires Araújo Barbosa, Pâmela Claudiane Marcelino Alves da Silva</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>3</b></span><div><strong>Monitoramento automatizado de bolsas coletoras de urina para pacientes hospitalares de unidade de terapia intensiva</strong><small>Alicia de Moraes Souza, Eduarda Estéffany de Moura Gonçalo, Maria Luiza de Medeiros Cachina, Nicolas Guedes Nunes, Vivian dos Santos Pereira</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>4</b></span><div><strong>Monitoramento de ocupação de leitos hospitalares</strong><small>Lucas Pastore Polese, Maria Fernanda de França Antunes, Pablo Henrico Farias da Costa, Susana Garcia Sabino</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>5</b></span><div><strong>Desenvolvimento e avaliação de um sistema de rastreamento de equipamentos médico-hospitalares por meio da tecnologia BLE</strong><small>Micaelly Cavalcante da Silva, Vinicius Ribeiro Rocha, Pedro Victor da Costa Santos, Jarbele Layse Laurentino Borges, Heliana Bezerra Soares, Caroline Dantas Vilar</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>6</b></span><div><strong>Processamento digital de imagens histológicas para segmentação e contagem de núcleos hepáticos</strong><small>Pedro Victor da Costa Santos, Vinicius Ribeiro Rocha, Thyana Maria Soares de S. Andrade, Heliana Bezerra Soares, Caroline Dantas Vilar</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>7</b></span><div><strong>Desafios de comunicação na engenharia clínica: uma revisão de escopo sobre a interface com setores hospitalares e processos internos</strong><small>Felipe Gabriel Souza de Morais</small></div></article>
+      </div></div>
+      <div class="setor"><h4><span>Setor B</span> Biomecânica, esporte e órteses</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>8</b></span><div><strong>Remo PR: monitoramento em tempo real para o remo paralímpico</strong><small>Lívian Cerqueira Mousinho Cordeiro de Sousa, Maria Alice Lopes da Silva, Mikael Marcos Rodrigues Costa da Silva, Mizael Cristino de Oliveira Queiroz, Raiury Lira Borges</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>9</b></span><div><strong>Protótipo exploratório de palmilha vibratória com resposta à pressão plantar</strong><small>Gabriella Lemos da Silva, Analice de Lima Fellinne, Ailla Beatriz Alves de Oliveira, Luiz Lampreia Neto, Luciana de Andrade Mendes</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>10</b></span><div><strong>Dispositivo instrumentado para análise da pisada em corredores</strong><small>Alexsandro Lima da Silva, João Henrique de Melo Cesar de Albuquerque, Rêmullo Brenno Galvão de Miranda Costa</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>11</b></span><div><strong>Compensação temporal de drift e estabilização no eixo Z para medição angular com duplo MPU-6500</strong><small>Eduardo Felipe Borges Fernandes, Lissa Maria Nascimento de Andrade, Gabrielly Blasques Oliveira Albuquerque, Mateus Mendes Soares de Oliveira</small></div></article>
+      </div></div>
+      <div class="setor"><h4><span>Setor C</span> Microscopia, imagem e anatomia</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>12</b></span><div><strong>Algoritmo de varredura automatizada e processamento de imagens para contagem de leucócitos</strong><small>Bárbara Trindade Espois, Eduardo Felipe Borges Fernandes, Geisa Miquelino de Souza, Lissa Maria Nascimento de Andrade, Luísa Tannus Lima</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>13</b></span><div><strong>Avaliação inicial de técnicas de PDI para rastreamento da trissomia 21 em ultrassonografias fetais 2D</strong><small>Luísa Tannus Lima, Lissa Maria Nascimento de Andrade</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>14</b></span><div><strong>Protótipo de atlas interativo em 3D para o estudo da anatomia esquelética</strong><small>Lissa Maria Nascimento de Andrade, Luísa Tannus Lima, Bárbara Trindade Espois</small><span class="tag-pi">Projeto Integrador</span></div></article>
+      </div></div>
+      <div class="setor"><h4><span>Setor D</span> Ensino e neurociência</h4><div class="trabs">
+        <article class="trab"><span class="mesa">Mesa<b>15</b></span><div><strong>Giro: o laboratório de neuroanatomia que vai com você</strong><small>Ana Clara Costa Silva, Ana Luiza Ohara de Queiroz, Joêmilly Wellen Lima da Silva, Liana Lysia Cavalcanti Vieira de Brito, Maria Eduarda da Silva Ferreira, Frederico Lemos dos Santos, Maricele Nascimento Barbosa, Pedro Paulo de Andrade Santos, Severino Peixoto Nunes Netto, Wigínio Gabriel de Lira Bandeira</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>16</b></span><div><strong>LoligoLabs: ambiente virtual interativo para ensino de eletrofisiologia baseado no modelo de Hodgkin e Huxley</strong><small>Pedro Victor da Costa Santos, Ângelo Gabriel Santos Vieira, Matheus de Araújo Guedes, Rodrigo Mateus Melo Campelo</small><span class="tag-pi">Projeto Integrador</span></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>17</b></span><div><strong>Filtragem numérica de sinais de EEG via funções de base radial (RBF): preservação morfológica da onda P300 para interfaces cérebro-computador</strong><small>Yuri Rafael Santos de Araújo</small></div></article>
+        <article class="trab"><span class="mesa">Mesa<b>18</b></span><div><strong>Padrões espectrais e topográficos do EEG associados à valência e à excitação na base DEAP: uma análise exploratória</strong><small>Micaelly Cavalcante da Silva, Heliana Bezerra Soares, Joilson Batista de Almeida Rêgo</small></div></article>
+      </div></div>
+    </div>
+  </div>
+</section>
+
 <section id="local">
   <div class="container">
     <p class="rotulo">Local</p>
@@ -595,16 +695,37 @@
   const t = setInterval(tick, 1000); tick();
 
   // Abas da programação
-  document.querySelectorAll('.aba').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.aba').forEach(x => { x.classList.remove('ativa'); x.setAttribute('aria-selected', 'false'); });
-    document.querySelectorAll('.dia').forEach(x => x.classList.remove('ativo'));
-    b.classList.add('ativa');
-    b.setAttribute('aria-selected', 'true');
-    el(b.dataset.dia).classList.add('ativo');
-  }));
+  document.querySelectorAll('.abas').forEach(g => {
+    const bs = g.querySelectorAll('.aba');
+    bs.forEach(b => b.addEventListener('click', () => {
+      bs.forEach(x => { x.classList.remove('ativa'); x.setAttribute('aria-selected', 'false'); el(x.dataset.dia).classList.remove('ativo'); });
+      b.classList.add('ativa');
+      b.setAttribute('aria-selected', 'true');
+      el(b.dataset.dia).classList.add('ativo');
+    }));
+  });
+
+  // Busca nos trabalhos da mostra
+  const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const caixaTrab = document.querySelector('#trabalhos .container');
+  el('busca-trab').addEventListener('input', e => {
+    const q = semAcento(e.target.value.trim());
+    caixaTrab.classList.toggle('buscando', q.length > 0);
+    let total = 0;
+    caixaTrab.querySelectorAll('.mostra-dia').forEach(d => {
+      let n = 0;
+      d.querySelectorAll('.setor').forEach(s => {
+        let k = 0;
+        s.querySelectorAll('.trab').forEach(t => { const ok = !q || semAcento(t.textContent).includes(q); t.classList.toggle('oculto', !ok); if (ok) k++; });
+        s.classList.toggle('vazio', k === 0); n += k;
+      });
+      d.classList.toggle('vazio', n === 0); total += n;
+    });
+    el('busca-vazio').hidden = total > 0;
+  });
 
   // No segundo dia, já abre a programação do dia 10
-  if (Date.now() >= new Date('2026-12-10T00:00:00-03:00').getTime()) el('aba-d2').click();
+  if (Date.now() >= new Date('2026-12-10T00:00:00-03:00').getTime()) { el('aba-d2').click(); el('aba-m2').click(); }
 
   // Menu mobile
   const menuBtn = document.querySelector('.menu-btn');
